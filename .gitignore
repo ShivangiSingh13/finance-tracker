@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+.streamlit/secrets.toml
+
+# real statements: keep these out of git
+statements/real_*
+statements/*.xlsx
+statements/*.xls
+statements/*.pdf
